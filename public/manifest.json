@@ -1,0 +1,20 @@
+{
+  "name": "IC2 Master · Integrated Chinese Vol. 2",
+  "short_name": "IC2 Master",
+  "description": "Suite educativa modular y offline para estudiar Integrated Chinese Vol. 2 (Lecciones 11–20) con flashcards SRS, banco de ejercicios y tutor IA contextual.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f8fa",
+  "theme_color": "#0f4c5c",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icon-512.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

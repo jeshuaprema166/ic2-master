@@ -1,0 +1,37 @@
+{
+  "id": "l20",
+  "number": 20,
+  "blockId": "C",
+  "titleEs": "En el Aeropuerto",
+  "titleEn": "At the Airport",
+  "titleZh": "在机场",
+  "titlePinyin": "zài jīchǎng",
+  "mission": "Facturar equipaje, embarcar y desenvolverse al llegar al destino.",
+  "status": "skeleton",
+  "dialogue1": {
+    "title": "Diálogo 1",
+    "subtitle": "Pendiente de cargar desde NotebookLM",
+    "kind": "dialogue",
+    "lines": []
+  },
+  "dialogue2": {
+    "title": "Diálogo 2",
+    "subtitle": "Pendiente de cargar desde NotebookLM",
+    "kind": "dialogue",
+    "lines": []
+  },
+  "vocab": [],
+  "grammar": [],
+  "culture": {
+    "title": "Cultural Literacy",
+    "summary": "Se completará al cargar la fuente de esta lección desde NotebookLM.",
+    "highlights": []
+  },
+  "extras": {
+    "wrapUp": [
+      "Facturar equipaje, embarcar y desenvolverse al llegar al destino."
+    ]
+  },
+  "exercises": [],
+  "resources": []
+}

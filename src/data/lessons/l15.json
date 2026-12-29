@@ -1,0 +1,37 @@
+{
+  "id": "l15",
+  "number": 15,
+  "blockId": "B",
+  "titleEs": "Ir al Médico",
+  "titleEn": "Seeing a Doctor",
+  "titleZh": "看病",
+  "titlePinyin": "kànbìng",
+  "mission": "Explicar síntomas, alergias, medicamentos y seguir recomendaciones médicas.",
+  "status": "skeleton",
+  "dialogue1": {
+    "title": "Diálogo 1",
+    "subtitle": "Pendiente de cargar desde NotebookLM",
+    "kind": "dialogue",
+    "lines": []
+  },
+  "dialogue2": {
+    "title": "Diálogo 2",
+    "subtitle": "Pendiente de cargar desde NotebookLM",
+    "kind": "dialogue",
+    "lines": []
+  },
+  "vocab": [],
+  "grammar": [],
+  "culture": {
+    "title": "Cultural Literacy",
+    "summary": "Se completará al cargar la fuente de esta lección desde NotebookLM.",
+    "highlights": []
+  },
+  "extras": {
+    "wrapUp": [
+      "Explicar síntomas, alergias, medicamentos y seguir recomendaciones médicas."
+    ]
+  },
+  "exercises": [],
+  "resources": []
+}

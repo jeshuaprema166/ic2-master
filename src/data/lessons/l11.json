@@ -1,0 +1,2016 @@
+{
+  "id": "l11",
+  "number": 11,
+  "blockId": "A",
+  "titleEs": "El Clima",
+  "titleEn": "Weather",
+  "titleZh": "天气",
+  "titlePinyin": "tiānqì",
+  "mission": "Comparar el clima entre días, entender pronósticos, quejarte de mal tiempo y dominar 比, 更, 会, 了 y 不但……而且…….",
+  "status": "ready",
+  "dialogue1": {
+    "title": "Diálogo 1 · El pronóstico de mañana",
+    "subtitle": "Conversación original de práctica sobre cambios de clima y comparativos",
+    "kind": "dialogue",
+    "context": "Dos compañeros revisan el pronóstico del tiempo antes de salir de clase.",
+    "lines": [
+      {
+        "id": "l11_d1_1",
+        "speaker": "小王",
+        "speakerPinyin": "Xiǎo Wáng",
+        "hanzi": "今天的天气比昨天冷一点儿。",
+        "pinyin": "Jīntiān de tiānqì bǐ zuótiān lěng yìdiǎnr.",
+        "translation": "El clima de hoy está un poco más frío que ayer."
+      },
+      {
+        "id": "l11_d1_2",
+        "speaker": "小李",
+        "speakerPinyin": "Xiǎo Lǐ",
+        "hanzi": "是啊，天气预报说下午可能会下雨。",
+        "pinyin": "Shì a, tiānqì yùbào shuō xiàwǔ kěnéng huì xià yǔ.",
+        "translation": "Sí, el pronóstico dice que por la tarde podría llover."
+      },
+      {
+        "id": "l11_d1_3",
+        "speaker": "小王",
+        "speakerPinyin": "Xiǎo Wáng",
+        "hanzi": "别忘了带雨伞！明天会怎么样？",
+        "pinyin": "Bié wàng le dài yǔsǎn! Míngtiān huì zěnmeyàng?",
+        "translation": "¡No olvides llevar paraguas! ¿Cómo estará mañana?"
+      },
+      {
+        "id": "l11_d1_4",
+        "speaker": "小李",
+        "speakerPinyin": "Xiǎo Lǐ",
+        "hanzi": "明天比今天更暖和，太好了！",
+        "pinyin": "Míngtiān bǐ jīntiān gèng nuǎnhuo, tài hǎo le!",
+        "translation": "Mañana estará aún más templado que hoy, ¡qué bien!"
+      }
+    ]
+  },
+  "dialogue2": {
+    "title": "Diálogo 2 · ¡Qué clima tan terrible!",
+    "subtitle": "Expresando molestias por el frío, viento y nieve",
+    "kind": "dialogue",
+    "context": "Dos amigos hablan por teléfono durante un día invernal ventoso.",
+    "lines": [
+      {
+        "id": "l11_d2_1",
+        "speaker": "小高",
+        "speakerPinyin": "Xiǎo Gāo",
+        "hanzi": "糟糕！外面又冷又刮风。",
+        "pinyin": "Zāogāo! Wàimiàn yòu lěng yòu guā fēng.",
+        "translation": "¡Qué mal! Afuera hace frío y viento a la vez."
+      },
+      {
+        "id": "l11_d2_2",
+        "speaker": "小李",
+        "speakerPinyin": "Xiǎo Lǐ",
+        "hanzi": "真的吗？今天的温度很低，而且是阴天。",
+        "pinyin": "Zhēn de ma? Jīntiān de wēndù hěn dī, érqiě shì yīntiān.",
+        "translation": "¿En serio? La temperatura de hoy está muy baja y además está nublado."
+      },
+      {
+        "id": "l11_d2_3",
+        "speaker": "小高",
+        "speakerPinyin": "Xiǎo Gāo",
+        "hanzi": "不但冷，而且可能要下雪了！",
+        "pinyin": "Búdàn lěng, érqiě kěnéng yào xià xuě le!",
+        "translation": "No solo hace frío, ¡sino que además parece que va a nevar!"
+      },
+      {
+        "id": "l11_d2_4",
+        "speaker": "小李",
+        "speakerPinyin": "Xiǎo Lǐ",
+        "hanzi": "我希望周末是晴天。",
+        "pinyin": "Wǒ xīwàng zhōumò shì qíngtiān.",
+        "translation": "Espero que el fin de semana sea soleado."
+      }
+    ]
+  },
+  "vocab": [
+    {
+      "id": "l11_v_tianqi",
+      "part": "d1",
+      "hanzi": "天气",
+      "pinyin": "tiānqì",
+      "meaning": "clima / tiempo",
+      "pos": "Sustantivo",
+      "exampleHanzi": "今天天气很好。",
+      "examplePinyin": "Jīntiān tiānqì hěn hǎo.",
+      "exampleMeaning": "Hoy hace muy buen tiempo."
+    },
+    {
+      "id": "l11_v_bi",
+      "part": "d1",
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "meaning": "en comparación con / que",
+      "pos": "Preposición",
+      "exampleHanzi": "今天比昨天冷。",
+      "examplePinyin": "Jīntiān bǐ zuótiān lěng.",
+      "exampleMeaning": "Hoy hace más frío que ayer."
+    },
+    {
+      "id": "l11_v_xiayu",
+      "part": "d1",
+      "hanzi": "下雨",
+      "pinyin": "xià yǔ",
+      "meaning": "llover",
+      "pos": "Verbo-objeto",
+      "exampleHanzi": "下午可能会下雨。",
+      "examplePinyin": "Xiàwǔ kěnéng huì xià yǔ.",
+      "exampleMeaning": "Por la tarde podría llover."
+    },
+    {
+      "id": "l11_v_yubao",
+      "part": "d1",
+      "hanzi": "预报",
+      "pinyin": "yùbào",
+      "meaning": "pronóstico / pronosticar",
+      "pos": "Sust./Verbo",
+      "exampleHanzi": "天气预报说会下雪。",
+      "examplePinyin": "Tiānqì yùbào shuō huì xià xuě.",
+      "exampleMeaning": "El pronóstico dice que nevará."
+    },
+    {
+      "id": "l11_v_geng",
+      "part": "d1",
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "meaning": "aún más",
+      "pos": "Adverbio",
+      "exampleHanzi": "明天会更暖和。",
+      "examplePinyin": "Míngtiān huì gèng nuǎnhuo.",
+      "exampleMeaning": "Mañana estará aún más templado."
+    },
+    {
+      "id": "l11_v_nuanhuo",
+      "part": "d1",
+      "hanzi": "暖和",
+      "pinyin": "nuǎnhuo",
+      "meaning": "templado / agradable",
+      "pos": "Adjetivo",
+      "exampleHanzi": "春天非常暖和。",
+      "examplePinyin": "Chūntiān fēicháng nuǎnhuo.",
+      "exampleMeaning": "La primavera es muy templada."
+    },
+    {
+      "id": "l11_v_leng",
+      "part": "d1",
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "meaning": "frío",
+      "pos": "Adjetivo",
+      "exampleHanzi": "冬天很冷。",
+      "examplePinyin": "Dōngtiān hěn lěng.",
+      "exampleMeaning": "El invierno es muy frío."
+    },
+    {
+      "id": "l11_v_re",
+      "part": "d1",
+      "hanzi": "热",
+      "pinyin": "rè",
+      "meaning": "caluroso / caliente",
+      "pos": "Adjetivo",
+      "exampleHanzi": "昨天比今天热。",
+      "examplePinyin": "Zuótiān bǐ jīntiān rè.",
+      "exampleMeaning": "Ayer hizo más calor que hoy."
+    },
+    {
+      "id": "l11_v_yusan",
+      "part": "d1",
+      "hanzi": "雨伞",
+      "pinyin": "yǔsǎn",
+      "meaning": "paraguas",
+      "pos": "Sustantivo",
+      "exampleHanzi": "别忘了带雨伞。",
+      "examplePinyin": "Bié wàng le dài yǔsǎn.",
+      "exampleMeaning": "No olvides llevar paraguas."
+    },
+    {
+      "id": "l11_v_xiaxue",
+      "part": "d2",
+      "hanzi": "下雪",
+      "pinyin": "xià xuě",
+      "meaning": "nevar",
+      "pos": "Verbo-objeto",
+      "exampleHanzi": "北京冬天常常下雪。",
+      "examplePinyin": "Běijīng dōngtiān chángcháng xià xuě.",
+      "exampleMeaning": "En Beijing nieva a menudo en invierno."
+    },
+    {
+      "id": "l11_v_guafeng",
+      "part": "d2",
+      "hanzi": "刮风",
+      "pinyin": "guā fēng",
+      "meaning": "hacer viento / soplar viento",
+      "pos": "Verbo-objeto",
+      "exampleHanzi": "外面刮大风呢！",
+      "examplePinyin": "Wàimiàn guā dà fēng ne!",
+      "exampleMeaning": "¡Afuera hace un viento fuerte!"
+    },
+    {
+      "id": "l11_v_zaogao",
+      "part": "d2",
+      "hanzi": "糟糕",
+      "pinyin": "zāogāo",
+      "meaning": "terrible / ¡qué mal!",
+      "pos": "Adjetivo",
+      "exampleHanzi": "今天的天气真糟糕。",
+      "examplePinyin": "Jīntiān de tiānqì zhēn zāogāo.",
+      "exampleMeaning": "El tiempo de hoy es terrible."
+    },
+    {
+      "id": "l11_v_feichang",
+      "part": "d2",
+      "hanzi": "非常",
+      "pinyin": "fēicháng",
+      "meaning": "sumamente / muy",
+      "pos": "Adverbio",
+      "exampleHanzi": "这里夏天非常热。",
+      "examplePinyin": "Zhèlǐ xiàtiān fēicháng rè.",
+      "exampleMeaning": "Aquí en verano hace muchísimo calor."
+    },
+    {
+      "id": "l11_v_qunian",
+      "part": "d2",
+      "hanzi": "去年",
+      "pinyin": "qùnián",
+      "meaning": "el año pasado",
+      "pos": "Tiempo",
+      "exampleHanzi": "去年雪下得很大。",
+      "examplePinyin": "Qùnián xuě xià de hěn dà.",
+      "exampleMeaning": "El año pasado nevó muchísimo."
+    },
+    {
+      "id": "l11_v_dianshi",
+      "part": "d2",
+      "hanzi": "温度",
+      "pinyin": "wēndù",
+      "meaning": "temperatura",
+      "pos": "Sustantivo",
+      "exampleHanzi": "今天的温度很低。",
+      "examplePinyin": "Jīntiān de wēndù hěn dī.",
+      "exampleMeaning": "La temperatura de hoy es muy baja."
+    },
+    {
+      "id": "l11_v_yintian",
+      "part": "d2",
+      "hanzi": "阴天",
+      "pinyin": "yīntiān",
+      "meaning": "día nublado",
+      "pos": "Sustantivo",
+      "exampleHanzi": "昨天是阴天。",
+      "examplePinyin": "Zuótiān shì yīntiān.",
+      "exampleMeaning": "Ayer fue un día nublado."
+    },
+    {
+      "id": "l11_v_qingtian",
+      "part": "d2",
+      "hanzi": "晴天",
+      "pinyin": "qíngtiān",
+      "meaning": "día soleado / despejado",
+      "pos": "Sustantivo",
+      "exampleHanzi": "我希望周末是晴天。",
+      "examplePinyin": "Wǒ xīwàng zhōumò shì qíngtiān.",
+      "exampleMeaning": "Espero que el fin de semana sea soleado."
+    },
+    {
+      "id": "l11_v_buda",
+      "part": "d2",
+      "hanzi": "不但……而且……",
+      "pinyin": "búdàn... érqiě...",
+      "meaning": "no solo..., sino también...",
+      "pos": "Conjunción",
+      "exampleHanzi": "这里不但冷，而且刮风。",
+      "examplePinyin": "Zhèlǐ búdàn lěng, érqiě guā fēng.",
+      "exampleMeaning": "Aquí no solo hace frío, sino que también hace viento."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "l11_g_bi",
+      "part": "d1",
+      "pattern": "A + 比 + B + Adj",
+      "title": "Comparativos con 比 (bǐ)",
+      "explanation": "Para comparar dos cosas o días en mandarín usamos A + 比 + B + Adjetivo. Nunca se usa 很 (hěn) delante del adjetivo en comparaciones simples; si quieres añadir grado usa 一点儿 o 多了 después del adjetivo.",
+      "examples": [
+        {
+          "hanzi": "今天比昨天冷一点儿。",
+          "pinyin": "Jīntiān bǐ zuótiān lěng yìdiǎnr.",
+          "meaning": "Hoy hace un poco más frío que ayer."
+        },
+        {
+          "hanzi": "明天比今天暖和多了。",
+          "pinyin": "Míngtiān bǐ jīntiān nuǎnhuo duō le.",
+          "meaning": "Mañana estará mucho más templado que hoy."
+        }
+      ]
+    },
+    {
+      "id": "l11_g_geng",
+      "part": "d1",
+      "pattern": "A + 比 + B + 更 + Adj",
+      "title": "Comparación intensificada con 更 (gèng)",
+      "explanation": "更 (gèng, \"aún más\") se coloca antes del adjetivo cuando ya se asume que B tiene esa cualidad y A la tiene en mayor grado.",
+      "examples": [
+        {
+          "hanzi": "昨天很冷，今天更冷。",
+          "pinyin": "Zuótiān hěn lěng, jīntiān gèng lěng.",
+          "meaning": "Ayer hizo frío y hoy hace aún más frío."
+        }
+      ]
+    },
+    {
+      "id": "l11_g_le_change",
+      "part": "d1",
+      "pattern": "… + 了 (cambio de estado)",
+      "title": "Partícula 了 para cambio de situación",
+      "explanation": "Al final de una oración sobre el clima, 了 indica un nuevo estado o cambio (ej. empezó a llover, ya hace más calor).",
+      "examples": [
+        {
+          "hanzi": "下雨了，快带雨伞！",
+          "pinyin": "Xià yǔ le, kuài dài yǔsǎn!",
+          "meaning": "¡Empezó a llover, lleva rápido el paraguas!"
+        }
+      ]
+    },
+    {
+      "id": "l11_g_budan",
+      "part": "d2",
+      "pattern": "不但……而且……",
+      "title": "No solo…, sino también…",
+      "explanation": "Conecta dos ideas o características que se suman. Si ambos verbos comparten el mismo sujeto, el sujeto va antes de 不但.",
+      "examples": [
+        {
+          "hanzi": "今天的天气不但冷，而且下雨。",
+          "pinyin": "Jīntiān de tiānqì búdàn lěng, érqiě xià yǔ.",
+          "meaning": "El tiempo de hoy no solo es frío, sino que además llueve."
+        }
+      ]
+    },
+    {
+      "id": "l11_g_you_you",
+      "part": "d2",
+      "pattern": "又 + Adj1 + 又 + Adj2",
+      "title": "Doble cualidad simultánea",
+      "explanation": "Se utiliza para describir dos adjetivos o estados que ocurren al mismo tiempo (muy frecuente para quejarse del clima).",
+      "examples": [
+        {
+          "hanzi": "这里又冷又刮风。",
+          "pinyin": "Zhèlǐ yòu lěng yòu guā fēng.",
+          "meaning": "Aquí hace frío y viento a la vez."
+        }
+      ]
+    },
+    {
+      "id": "l11_g_hui",
+      "part": "d2",
+      "pattern": "Sujeto + 会 + Verbo",
+      "title": "Probabilidad o predicción con 会 (huì)",
+      "explanation": "En pronósticos del tiempo, 会 indica que es muy probable que algo suceda en el futuro.",
+      "examples": [
+        {
+          "hanzi": "明天会下雪吗？",
+          "pinyin": "Míngtiān huì xià xuě ma?",
+          "meaning": "¿Nevará mañana?"
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "title": "Cómo hablar del clima en China",
+    "summary": "En China las estaciones son muy marcadas entre el norte (inviernos secos y con nieve) y el sur (más húmedo y lluvioso). Preguntar por el clima o comentar “今天真冷” es una forma muy común de iniciar una conversación cortés.",
+    "highlights": [
+      "En el pronóstico del tiempo oficial suelen usar grados Celsius (摄氏度 shèshìdù).",
+      "带雨伞 (llevar paraguas) es útil tanto para la lluvia como para protegerse del sol en verano.",
+      "El contraste norte/sur (南方 vs. 北方) influye hasta en si los apartamentos tienen calefacción central."
+    ]
+  },
+  "extras": {
+    "getReal": {
+      "title": "Get Real with Chinese",
+      "items": [
+        {
+          "heading": "¡Qué desastre!",
+          "hanzi": "糟糕！(zāogāo)",
+          "note": "Muy usado en conversación cotidiana cuando algo sale mal o cambia el clima de golpe."
+        },
+        {
+          "heading": "¡Está helando!",
+          "hanzi": "冷死了！(lěng sǐ le)",
+          "note": "Hipérbole coloquial literal \"frío de morir\", típica entre amigos."
+        }
+      ]
+    },
+    "howAboutYou": {
+      "title": "How About You?",
+      "items": [
+        {
+          "heading": "Tu ciudad",
+          "hanzi": "你住的地方夏天热不热？冬天呢？",
+          "note": "Intenta responder comparando con otra estación usando 比 y 更."
+        }
+      ]
+    },
+    "characterizeIt": {
+      "title": "Characterize It!",
+      "items": [
+        {
+          "heading": "Radical de lluvia (雨)",
+          "hanzi": "雪 · 雷 · 雾",
+          "note": "Muchos caracteres relacionados con el clima llevan arriba el componente 雨 (yǔ, lluvia)."
+        }
+      ]
+    },
+    "chineseChat": {
+      "title": "Chinese Chat",
+      "items": [
+        {
+          "heading": "Mensaje rápido",
+          "hanzi": "下午下雨了，你带伞了吗？",
+          "note": "Practica enviar una respuesta breve diciendo si llevas paraguas o no."
+        }
+      ]
+    },
+    "wrapUp": [
+      "Describir y comparar el clima entre dos días usando 比 y 更.",
+      "Hablar de pronósticos con 会 y cambios repentinos con 了.",
+      "Combinar características climáticas con 不但……而且…… y 又……又……."
+    ]
+  },
+  "exercises": [
+    {
+      "id": "l11_basic_d1_zhes_1",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d1",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "¿Qué significa \"天气\" (tiānqì)?",
+      "hint": "Sustantivo",
+      "audioText": "天气",
+      "options": [
+        "llover",
+        "pronóstico / pronosticar",
+        "clima / tiempo",
+        "en comparación con / que"
+      ],
+      "answer": "clima / tiempo",
+      "explanation": "天气 (tiānqì) significa \"clima / tiempo\". Ej.: 今天天气很好。",
+      "targetId": "l11_v_tianqi"
+    },
+    {
+      "id": "l11_basic_d1_zhes_2",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d1",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "¿Qué significa \"比\" (bǐ)?",
+      "hint": "Preposición",
+      "audioText": "比",
+      "options": [
+        "en comparación con / que",
+        "clima / tiempo",
+        "llover",
+        "pronóstico / pronosticar"
+      ],
+      "answer": "en comparación con / que",
+      "explanation": "比 (bǐ) significa \"en comparación con / que\". Ej.: 今天比昨天冷。",
+      "targetId": "l11_v_bi"
+    },
+    {
+      "id": "l11_basic_d1_zhes_3",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d1",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "¿Qué significa \"下雨\" (xià yǔ)?",
+      "hint": "Verbo-objeto",
+      "audioText": "下雨",
+      "options": [
+        "en comparación con / que",
+        "pronóstico / pronosticar",
+        "llover",
+        "clima / tiempo"
+      ],
+      "answer": "llover",
+      "explanation": "下雨 (xià yǔ) significa \"llover\". Ej.: 下午可能会下雨。",
+      "targetId": "l11_v_xiayu"
+    },
+    {
+      "id": "l11_basic_d1_eszh_1",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d1",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"pronóstico / pronosticar\"?",
+      "hint": "Sust./Verbo",
+      "audioText": "预报",
+      "options": [
+        "天气 (tiānqì)",
+        "比 (bǐ)",
+        "下雨 (xià yǔ)",
+        "预报 (yùbào)"
+      ],
+      "answer": "预报 (yùbào)",
+      "explanation": "\"pronóstico / pronosticar\" se dice 预报 (yùbào).",
+      "targetId": "l11_v_yubao"
+    },
+    {
+      "id": "l11_basic_d1_eszh_2",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d1",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"aún más\"?",
+      "hint": "Adverbio",
+      "audioText": "更",
+      "options": [
+        "比 (bǐ)",
+        "下雨 (xià yǔ)",
+        "更 (gèng)",
+        "天气 (tiānqì)"
+      ],
+      "answer": "更 (gèng)",
+      "explanation": "\"aún más\" se dice 更 (gèng).",
+      "targetId": "l11_v_geng"
+    },
+    {
+      "id": "l11_basic_d1_eszh_3",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d1",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"templado / agradable\"?",
+      "hint": "Adjetivo",
+      "audioText": "暖和",
+      "options": [
+        "下雨 (xià yǔ)",
+        "暖和 (nuǎnhuo)",
+        "天气 (tiānqì)",
+        "比 (bǐ)"
+      ],
+      "answer": "暖和 (nuǎnhuo)",
+      "explanation": "\"templado / agradable\" se dice 暖和 (nuǎnhuo).",
+      "targetId": "l11_v_nuanhuo"
+    },
+    {
+      "id": "l11_basic_d1_ctx_1",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d1",
+      "direction": "context",
+      "type": "listen",
+      "prompt": "Escucha el audio en mandarín y selecciona su significado:",
+      "audioText": "冷",
+      "options": [
+        "frío",
+        "clima / tiempo",
+        "en comparación con / que",
+        "llover"
+      ],
+      "answer": "frío",
+      "explanation": "Escuchaste 冷 (lěng): \"frío\".",
+      "targetId": "l11_v_leng"
+    },
+    {
+      "id": "l11_basic_d1_ctx_2",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d1",
+      "direction": "context",
+      "type": "fill",
+      "prompt": "Completa la oración: 昨天比今天____。 (Ayer hizo más calor que hoy.)",
+      "hint": "rè",
+      "audioText": "昨天比今天热。",
+      "options": [
+        "天气",
+        "比",
+        "下雨",
+        "热"
+      ],
+      "answer": "热",
+      "explanation": "Oración completa: 昨天比今天热。 (Zuótiān bǐ jīntiān rè.).",
+      "targetId": "l11_v_re"
+    },
+    {
+      "id": "l11_basic_d1_ctx_3",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d1",
+      "direction": "context",
+      "type": "listen",
+      "prompt": "Escucha la frase y elige a qué palabra clave corresponde:",
+      "audioText": "别忘了带雨伞。",
+      "options": [
+        "比",
+        "下雨",
+        "雨伞",
+        "天气"
+      ],
+      "answer": "雨伞",
+      "explanation": "La frase dice: 别忘了带雨伞。 — \"No olvides llevar paraguas.\".",
+      "targetId": "l11_v_yusan"
+    },
+    {
+      "id": "l11_basic_d2_zhes_1",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d2",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "¿Qué significa \"下雪\" (xià xuě)?",
+      "hint": "Verbo-objeto",
+      "audioText": "下雪",
+      "options": [
+        "hacer viento / soplar viento",
+        "terrible / ¡qué mal!",
+        "sumamente / muy",
+        "nevar"
+      ],
+      "answer": "nevar",
+      "explanation": "下雪 (xià xuě) significa \"nevar\". Ej.: 北京冬天常常下雪。",
+      "targetId": "l11_v_xiaxue"
+    },
+    {
+      "id": "l11_basic_d2_zhes_2",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d2",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "¿Qué significa \"刮风\" (guā fēng)?",
+      "hint": "Verbo-objeto",
+      "audioText": "刮风",
+      "options": [
+        "hacer viento / soplar viento",
+        "nevar",
+        "terrible / ¡qué mal!",
+        "sumamente / muy"
+      ],
+      "answer": "hacer viento / soplar viento",
+      "explanation": "刮风 (guā fēng) significa \"hacer viento / soplar viento\". Ej.: 外面刮大风呢！",
+      "targetId": "l11_v_guafeng"
+    },
+    {
+      "id": "l11_basic_d2_zhes_3",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d2",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "¿Qué significa \"糟糕\" (zāogāo)?",
+      "hint": "Adjetivo",
+      "audioText": "糟糕",
+      "options": [
+        "terrible / ¡qué mal!",
+        "nevar",
+        "hacer viento / soplar viento",
+        "sumamente / muy"
+      ],
+      "answer": "terrible / ¡qué mal!",
+      "explanation": "糟糕 (zāogāo) significa \"terrible / ¡qué mal!\". Ej.: 今天的天气真糟糕。",
+      "targetId": "l11_v_zaogao"
+    },
+    {
+      "id": "l11_basic_d2_eszh_1",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d2",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"sumamente / muy\"?",
+      "hint": "Adverbio",
+      "audioText": "非常",
+      "options": [
+        "下雪 (xià xuě)",
+        "刮风 (guā fēng)",
+        "糟糕 (zāogāo)",
+        "非常 (fēicháng)"
+      ],
+      "answer": "非常 (fēicháng)",
+      "explanation": "\"sumamente / muy\" se dice 非常 (fēicháng).",
+      "targetId": "l11_v_feichang"
+    },
+    {
+      "id": "l11_basic_d2_eszh_2",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d2",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"el año pasado\"?",
+      "hint": "Tiempo",
+      "audioText": "去年",
+      "options": [
+        "刮风 (guā fēng)",
+        "糟糕 (zāogāo)",
+        "去年 (qùnián)",
+        "下雪 (xià xuě)"
+      ],
+      "answer": "去年 (qùnián)",
+      "explanation": "\"el año pasado\" se dice 去年 (qùnián).",
+      "targetId": "l11_v_qunian"
+    },
+    {
+      "id": "l11_basic_d2_eszh_3",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d2",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"temperatura\"?",
+      "hint": "Sustantivo",
+      "audioText": "温度",
+      "options": [
+        "糟糕 (zāogāo)",
+        "温度 (wēndù)",
+        "下雪 (xià xuě)",
+        "刮风 (guā fēng)"
+      ],
+      "answer": "温度 (wēndù)",
+      "explanation": "\"temperatura\" se dice 温度 (wēndù).",
+      "targetId": "l11_v_dianshi"
+    },
+    {
+      "id": "l11_basic_d2_ctx_1",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d2",
+      "direction": "context",
+      "type": "listen",
+      "prompt": "Escucha el audio en mandarín y selecciona su significado:",
+      "audioText": "阴天",
+      "options": [
+        "terrible / ¡qué mal!",
+        "día nublado",
+        "nevar",
+        "hacer viento / soplar viento"
+      ],
+      "answer": "día nublado",
+      "explanation": "Escuchaste 阴天 (yīntiān): \"día nublado\".",
+      "targetId": "l11_v_yintian"
+    },
+    {
+      "id": "l11_basic_d2_ctx_2",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d2",
+      "direction": "context",
+      "type": "fill",
+      "prompt": "Completa la oración: 我希望周末是____。 (Espero que el fin de semana sea soleado.)",
+      "hint": "qíngtiān",
+      "audioText": "我希望周末是晴天。",
+      "options": [
+        "刮风",
+        "糟糕",
+        "晴天",
+        "下雪"
+      ],
+      "answer": "晴天",
+      "explanation": "Oración completa: 我希望周末是晴天。 (Wǒ xīwàng zhōumò shì qíngtiān.).",
+      "targetId": "l11_v_qingtian"
+    },
+    {
+      "id": "l11_basic_d2_ctx_3",
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "d2",
+      "direction": "context",
+      "type": "listen",
+      "prompt": "Escucha la frase y elige a qué palabra clave corresponde:",
+      "audioText": "这里不但冷，而且刮风。",
+      "options": [
+        "不但……而且……",
+        "下雪",
+        "刮风",
+        "糟糕"
+      ],
+      "answer": "不但……而且……",
+      "explanation": "La frase dice: 这里不但冷，而且刮风。 — \"Aquí no solo hace frío, sino que también hace viento.\".",
+      "targetId": "l11_v_buda"
+    },
+    {
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "grammar",
+      "direction": "zh-es",
+      "type": "mcq",
+      "id": "l11_basic_grammar_zhes_1",
+      "prompt": "¿Qué significa la oración \"今天比昨天冷\"?",
+      "audioText": "今天比昨天冷",
+      "options": [
+        "Hoy hace más frío que ayer.",
+        "Ayer hizo más frío que hoy.",
+        "Hoy hace tanto frío como ayer.",
+        "Mañana hará mucho calor."
+      ],
+      "answer": "Hoy hace más frío que ayer.",
+      "explanation": "Con A 比 B + Adjetivo, A tiene más de esa cualidad que B.",
+      "targetId": "l11_g_bi"
+    },
+    {
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "grammar",
+      "direction": "zh-es",
+      "type": "mcq",
+      "id": "l11_basic_grammar_zhes_2",
+      "prompt": "¿Cuál es el sentido de \"更\" en \"明天会更暖和\"?",
+      "audioText": "明天会更暖和",
+      "options": [
+        "Aún más",
+        "Un poco menos",
+        "Nunca",
+        "Ayer"
+      ],
+      "answer": "Aún más",
+      "explanation": "更 (gèng) intensifica una comparación: \"aún más templado\".",
+      "targetId": "l11_g_geng"
+    },
+    {
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "grammar",
+      "direction": "zh-es",
+      "type": "mcq",
+      "id": "l11_basic_grammar_zhes_3",
+      "prompt": "¿Qué indica la partícula 了 al final de \"下雨了\"?",
+      "audioText": "下雨了",
+      "options": [
+        "Un cambio de situación: empezó a llover",
+        "Una comparación entre dos días",
+        "Una pregunta cerrada",
+        "Una acción habitual del pasado"
+      ],
+      "answer": "Un cambio de situación: empezó a llover",
+      "explanation": "了 final marca que ahora ocurre un estado nuevo respecto a antes.",
+      "targetId": "l11_g_le_change"
+    },
+    {
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "grammar",
+      "direction": "es-zh",
+      "type": "mcq",
+      "id": "l11_basic_grammar_eszh_1",
+      "prompt": "Traduce al chino: \"Ayer hizo más calor que hoy.\"",
+      "audioText": "昨天比今天热",
+      "options": [
+        "昨天比今天热。",
+        "昨天很比今天热。",
+        "今天比昨天热。",
+        "昨天热比今天。"
+      ],
+      "answer": "昨天比今天热。",
+      "explanation": "La estructura correcta es A 比 B + Adjetivo, sin 很.",
+      "targetId": "l11_g_bi"
+    },
+    {
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "grammar",
+      "direction": "es-zh",
+      "type": "mcq",
+      "id": "l11_basic_grammar_eszh_2",
+      "prompt": "Traduce: \"Mañana nevará (probabilidad).\"",
+      "audioText": "明天会下雪",
+      "options": [
+        "明天会下雪。",
+        "明天下雪比。",
+        "明天更下雪。",
+        "明天下雪了昨天。"
+      ],
+      "answer": "明天会下雪。",
+      "explanation": "En pronósticos del clima, 会 indica predicción probable.",
+      "targetId": "l11_g_hui"
+    },
+    {
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "grammar",
+      "direction": "es-zh",
+      "type": "mcq",
+      "id": "l11_basic_grammar_eszh_3",
+      "prompt": "¿Cómo dices \"frío y con viento a la vez\"?",
+      "audioText": "又冷又刮风",
+      "options": [
+        "又冷又刮风",
+        "比冷比刮风",
+        "更冷更刮风",
+        "会冷会刮风"
+      ],
+      "answer": "又冷又刮风",
+      "explanation": "又 + A + 又 + B une dos cualidades simultáneas.",
+      "targetId": "l11_g_you_you"
+    },
+    {
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "grammar",
+      "direction": "context",
+      "type": "fill",
+      "id": "l11_basic_grammar_ctx_1",
+      "prompt": "Completa la comparación: 今天 ___ 昨天暖和。",
+      "audioText": "今天比昨天暖和",
+      "options": [
+        "比",
+        "很",
+        "会",
+        "又"
+      ],
+      "answer": "比",
+      "explanation": "Para comparar dos días usamos 比 entre A y B.",
+      "targetId": "l11_g_bi"
+    },
+    {
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "grammar",
+      "direction": "context",
+      "type": "order",
+      "id": "l11_basic_grammar_ctx_2",
+      "prompt": "Ordena las palabras para decir: \"Hoy hace más frío que ayer.\"",
+      "audioText": "今天比昨天冷",
+      "tokens": [
+        "冷",
+        "比",
+        "昨天",
+        "今天"
+      ],
+      "answer": "今天 比 昨天 冷",
+      "explanation": "Orden correcto: 今天 (A) 比 昨天 (B) 冷 (Adj).",
+      "targetId": "l11_g_bi"
+    },
+    {
+      "lessonId": "l11",
+      "level": "basic",
+      "part": "grammar",
+      "direction": "context",
+      "type": "listen",
+      "id": "l11_basic_grammar_ctx_3",
+      "prompt": "Escucha y elige la estructura gramatical que se usa:",
+      "audioText": "下雨了，快带雨伞",
+      "options": [
+        "了 de cambio de estado",
+        "比 de comparación",
+        "不但……而且……",
+        "又……又……"
+      ],
+      "answer": "了 de cambio de estado",
+      "explanation": "Se escucha 下雨了 (\"ya empezó a llover\").",
+      "targetId": "l11_g_le_change"
+    },
+    {
+      "id": "l11_intermediate_d1_zhes_1",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d1",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "Identifica el significado correcto de \"预报\":",
+      "audioText": "预报",
+      "options": [
+        "pronóstico / pronosticar",
+        "clima / tiempo",
+        "en comparación con / que",
+        "llover"
+      ],
+      "answer": "pronóstico / pronosticar",
+      "explanation": "预报 (yùbào) significa \"pronóstico / pronosticar\". Ej.: 天气预报说会下雪。",
+      "targetId": "l11_v_yubao"
+    },
+    {
+      "id": "l11_intermediate_d1_zhes_2",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d1",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "Identifica el significado correcto de \"更\":",
+      "audioText": "更",
+      "options": [
+        "llover",
+        "aún más",
+        "clima / tiempo",
+        "en comparación con / que"
+      ],
+      "answer": "aún más",
+      "explanation": "更 (gèng) significa \"aún más\". Ej.: 明天会更暖和。",
+      "targetId": "l11_v_geng"
+    },
+    {
+      "id": "l11_intermediate_d1_zhes_3",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d1",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "Identifica el significado correcto de \"暖和\":",
+      "audioText": "暖和",
+      "options": [
+        "templado / agradable",
+        "clima / tiempo",
+        "en comparación con / que",
+        "llover"
+      ],
+      "answer": "templado / agradable",
+      "explanation": "暖和 (nuǎnhuo) significa \"templado / agradable\". Ej.: 春天非常暖和。",
+      "targetId": "l11_v_nuanhuo"
+    },
+    {
+      "id": "l11_intermediate_d1_eszh_1",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d1",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"frío\"?",
+      "hint": "Adjetivo",
+      "audioText": "冷",
+      "options": [
+        "比",
+        "下雨",
+        "冷",
+        "天气"
+      ],
+      "answer": "冷",
+      "explanation": "\"frío\" se dice 冷 (lěng).",
+      "targetId": "l11_v_leng"
+    },
+    {
+      "id": "l11_intermediate_d1_eszh_2",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d1",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"caluroso / caliente\"?",
+      "hint": "Adjetivo",
+      "audioText": "热",
+      "options": [
+        "下雨",
+        "热",
+        "天气",
+        "比"
+      ],
+      "answer": "热",
+      "explanation": "\"caluroso / caliente\" se dice 热 (rè).",
+      "targetId": "l11_v_re"
+    },
+    {
+      "id": "l11_intermediate_d1_eszh_3",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d1",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"paraguas\"?",
+      "hint": "Sustantivo",
+      "audioText": "雨伞",
+      "options": [
+        "雨伞",
+        "天气",
+        "比",
+        "下雨"
+      ],
+      "answer": "雨伞",
+      "explanation": "\"paraguas\" se dice 雨伞 (yǔsǎn).",
+      "targetId": "l11_v_yusan"
+    },
+    {
+      "id": "l11_intermediate_d1_ctx_1",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d1",
+      "direction": "context",
+      "type": "listen",
+      "prompt": "Escucha el audio en mandarín y selecciona su significado:",
+      "audioText": "天气",
+      "options": [
+        "llover",
+        "pronóstico / pronosticar",
+        "clima / tiempo",
+        "en comparación con / que"
+      ],
+      "answer": "clima / tiempo",
+      "explanation": "Escuchaste 天气 (tiānqì): \"clima / tiempo\".",
+      "targetId": "l11_v_tianqi"
+    },
+    {
+      "id": "l11_intermediate_d1_ctx_2",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d1",
+      "direction": "context",
+      "type": "fill",
+      "prompt": "Completa la oración: 今天____昨天冷。 (Hoy hace más frío que ayer.)",
+      "hint": "bǐ",
+      "audioText": "今天比昨天冷。",
+      "options": [
+        "天气",
+        "下雨",
+        "预报",
+        "比"
+      ],
+      "answer": "比",
+      "explanation": "Oración completa: 今天比昨天冷。 (Jīntiān bǐ zuótiān lěng.).",
+      "targetId": "l11_v_bi"
+    },
+    {
+      "id": "l11_intermediate_d1_ctx_3",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d1",
+      "direction": "context",
+      "type": "listen",
+      "prompt": "Escucha la frase y elige a qué palabra clave corresponde:",
+      "audioText": "下午可能会下雨。",
+      "options": [
+        "比",
+        "预报",
+        "下雨",
+        "天气"
+      ],
+      "answer": "下雨",
+      "explanation": "La frase dice: 下午可能会下雨。 — \"Por la tarde podría llover.\".",
+      "targetId": "l11_v_xiayu"
+    },
+    {
+      "id": "l11_intermediate_d2_zhes_1",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d2",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "Identifica el significado correcto de \"非常\":",
+      "audioText": "非常",
+      "options": [
+        "terrible / ¡qué mal!",
+        "sumamente / muy",
+        "nevar",
+        "hacer viento / soplar viento"
+      ],
+      "answer": "sumamente / muy",
+      "explanation": "非常 (fēicháng) significa \"sumamente / muy\". Ej.: 这里夏天非常热。",
+      "targetId": "l11_v_feichang"
+    },
+    {
+      "id": "l11_intermediate_d2_zhes_2",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d2",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "Identifica el significado correcto de \"去年\":",
+      "audioText": "去年",
+      "options": [
+        "nevar",
+        "hacer viento / soplar viento",
+        "terrible / ¡qué mal!",
+        "el año pasado"
+      ],
+      "answer": "el año pasado",
+      "explanation": "去年 (qùnián) significa \"el año pasado\". Ej.: 去年雪下得很大。",
+      "targetId": "l11_v_qunian"
+    },
+    {
+      "id": "l11_intermediate_d2_zhes_3",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d2",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "Identifica el significado correcto de \"温度\":",
+      "audioText": "温度",
+      "options": [
+        "terrible / ¡qué mal!",
+        "temperatura",
+        "nevar",
+        "hacer viento / soplar viento"
+      ],
+      "answer": "temperatura",
+      "explanation": "温度 (wēndù) significa \"temperatura\". Ej.: 今天的温度很低。",
+      "targetId": "l11_v_dianshi"
+    },
+    {
+      "id": "l11_intermediate_d2_eszh_1",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d2",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"día nublado\"?",
+      "hint": "Sustantivo",
+      "audioText": "阴天",
+      "options": [
+        "刮风",
+        "糟糕",
+        "阴天",
+        "下雪"
+      ],
+      "answer": "阴天",
+      "explanation": "\"día nublado\" se dice 阴天 (yīntiān).",
+      "targetId": "l11_v_yintian"
+    },
+    {
+      "id": "l11_intermediate_d2_eszh_2",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d2",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"día soleado / despejado\"?",
+      "hint": "Sustantivo",
+      "audioText": "晴天",
+      "options": [
+        "糟糕",
+        "晴天",
+        "下雪",
+        "刮风"
+      ],
+      "answer": "晴天",
+      "explanation": "\"día soleado / despejado\" se dice 晴天 (qíngtiān).",
+      "targetId": "l11_v_qingtian"
+    },
+    {
+      "id": "l11_intermediate_d2_eszh_3",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d2",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"no solo..., sino también...\"?",
+      "hint": "Conjunción",
+      "audioText": "不但……而且……",
+      "options": [
+        "不但……而且……",
+        "下雪",
+        "刮风",
+        "糟糕"
+      ],
+      "answer": "不但……而且……",
+      "explanation": "\"no solo..., sino también...\" se dice 不但……而且…… (búdàn... érqiě...).",
+      "targetId": "l11_v_buda"
+    },
+    {
+      "id": "l11_intermediate_d2_ctx_1",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d2",
+      "direction": "context",
+      "type": "listen",
+      "prompt": "Escucha el audio en mandarín y selecciona su significado:",
+      "audioText": "下雪",
+      "options": [
+        "hacer viento / soplar viento",
+        "terrible / ¡qué mal!",
+        "sumamente / muy",
+        "nevar"
+      ],
+      "answer": "nevar",
+      "explanation": "Escuchaste 下雪 (xià xuě): \"nevar\".",
+      "targetId": "l11_v_xiaxue"
+    },
+    {
+      "id": "l11_intermediate_d2_ctx_2",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d2",
+      "direction": "context",
+      "type": "fill",
+      "prompt": "Completa según la traducción: \"¡Afuera hace un viento fuerte!\"",
+      "hint": "guā fēng",
+      "audioText": "外面刮大风呢！",
+      "options": [
+        "糟糕",
+        "非常",
+        "刮风",
+        "下雪"
+      ],
+      "answer": "刮风",
+      "explanation": "Oración completa: 外面刮大风呢！ (Wàimiàn guā dà fēng ne!).",
+      "targetId": "l11_v_guafeng"
+    },
+    {
+      "id": "l11_intermediate_d2_ctx_3",
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "d2",
+      "direction": "context",
+      "type": "listen",
+      "prompt": "Escucha la frase y elige a qué palabra clave corresponde:",
+      "audioText": "今天的天气真糟糕。",
+      "options": [
+        "刮风",
+        "非常",
+        "糟糕",
+        "下雪"
+      ],
+      "answer": "糟糕",
+      "explanation": "La frase dice: 今天的天气真糟糕。 — \"El tiempo de hoy es terrible.\".",
+      "targetId": "l11_v_zaogao"
+    },
+    {
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "grammar",
+      "direction": "zh-es",
+      "type": "mcq",
+      "id": "l11_intermediate_grammar_zhes_1",
+      "prompt": "¿Qué expresa \"这里不但冷，而且刮风\"?",
+      "audioText": "这里不但冷，而且刮风",
+      "options": [
+        "Aquí no solo hace frío, sino que también hace viento.",
+        "Aquí hace más frío que en el norte.",
+        "Aquí antes hacía viento pero ya no.",
+        "Aquí llueve en lugar de nevar."
+      ],
+      "answer": "Aquí no solo hace frío, sino que también hace viento.",
+      "explanation": "不但……而且…… conecta dos rasgos que se suman.",
+      "targetId": "l11_g_budan"
+    },
+    {
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "grammar",
+      "direction": "zh-es",
+      "type": "mcq",
+      "id": "l11_intermediate_grammar_zhes_2",
+      "prompt": "¿Qué matiz agrega \"一点儿\" en \"今天比昨天冷一点儿\"?",
+      "audioText": "今天比昨天冷一点儿",
+      "options": [
+        "Un poco más frío",
+        "Muchísimo más frío",
+        "Nada frío",
+        "Igual de frío"
+      ],
+      "answer": "Un poco más frío",
+      "explanation": "一点儿 después del adjetivo indica una diferencia pequeña.",
+      "targetId": "l11_g_bi"
+    },
+    {
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "grammar",
+      "direction": "zh-es",
+      "type": "mcq",
+      "id": "l11_intermediate_grammar_zhes_3",
+      "prompt": "Interpreta: \"昨天很热，今天更热。\"",
+      "audioText": "昨天很热，今天更热",
+      "options": [
+        "Ayer hizo mucho calor y hoy hace aún más calor.",
+        "Ayer hizo calor, pero hoy hace frío.",
+        "Hoy hace un poco menos calor que ayer.",
+        "Mañana estará más templado."
+      ],
+      "answer": "Ayer hizo mucho calor y hoy hace aún más calor.",
+      "explanation": "更 (gèng) añade un grado superior sobre una base ya existente.",
+      "targetId": "l11_g_geng"
+    },
+    {
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "grammar",
+      "direction": "es-zh",
+      "type": "mcq",
+      "id": "l11_intermediate_grammar_eszh_1",
+      "prompt": "Elige la traducción correcta: \"Mañana estará mucho más templado que hoy.\"",
+      "audioText": "明天比今天暖和多了",
+      "options": [
+        "明天比今天暖和多了。",
+        "明天很比今天暖和。",
+        "明天比今天很暖和。",
+        "明天又暖和又今天。"
+      ],
+      "answer": "明天比今天暖和多了。",
+      "explanation": "多了 tras el adjetivo expresa una diferencia grande en comparaciones con 比.",
+      "targetId": "l11_g_bi"
+    },
+    {
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "grammar",
+      "direction": "es-zh",
+      "type": "mcq",
+      "id": "l11_intermediate_grammar_eszh_2",
+      "prompt": "Traduce: \"No solo llueve, sino que también hace viento.\"",
+      "audioText": "不但下雨，而且刮风",
+      "options": [
+        "不但下雨，而且刮风。",
+        "比下雨，比刮风。",
+        "虽然下雨，所以刮风。",
+        "会下雨，了刮风。"
+      ],
+      "answer": "不但下雨，而且刮风。",
+      "explanation": "Se utiliza el par correlativo 不但……而且…….",
+      "targetId": "l11_g_budan"
+    },
+    {
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "grammar",
+      "direction": "es-zh",
+      "type": "mcq",
+      "id": "l11_intermediate_grammar_eszh_3",
+      "prompt": "¿Cómo preguntas si mañana nevará?",
+      "audioText": "明天会下雪吗",
+      "options": [
+        "明天会下雪吗？",
+        "明天比下雪吗？",
+        "明天更下雪吗？",
+        "明天又下雪吗？"
+      ],
+      "answer": "明天会下雪吗？",
+      "explanation": "Usamos 会 para predicciones meteorológicas futuras.",
+      "targetId": "l11_g_hui"
+    },
+    {
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "grammar",
+      "direction": "context",
+      "type": "fill",
+      "id": "l11_intermediate_grammar_ctx_1",
+      "prompt": "Completa el par correlativo: 今天 ___ 阴天，而且有点儿冷。",
+      "audioText": "今天不但阴天，而且有点儿冷",
+      "options": [
+        "不但",
+        "比",
+        "又",
+        "更"
+      ],
+      "answer": "不但",
+      "explanation": "Cuando aparece 而且 en la segunda parte, la primera lleva 不但.",
+      "targetId": "l11_g_budan"
+    },
+    {
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "grammar",
+      "direction": "context",
+      "type": "order",
+      "id": "l11_intermediate_grammar_ctx_2",
+      "prompt": "Ordena la oración: \"Aquí hace frío y viento a la vez.\"",
+      "audioText": "这里又冷又刮风",
+      "tokens": [
+        "刮风",
+        "冷",
+        "又",
+        "又",
+        "这里"
+      ],
+      "answer": "这里 又 冷 又 刮风",
+      "explanation": "Estructura: Sujeto + 又 + Adj1 + 又 + Adj2/Verbo.",
+      "targetId": "l11_g_you_you"
+    },
+    {
+      "lessonId": "l11",
+      "level": "intermediate",
+      "part": "grammar",
+      "direction": "context",
+      "type": "listen",
+      "id": "l11_intermediate_grammar_ctx_3",
+      "prompt": "Escucha y determina si la diferencia de temperatura es grande o pequeña:",
+      "audioText": "明天比今天暖和多了",
+      "options": [
+        "Diferencia grande (多了)",
+        "Diferencia pequeña (一点儿)",
+        "No hay comparación",
+        "Indica lluvia"
+      ],
+      "answer": "Diferencia grande (多了)",
+      "explanation": "Se dice 暖和多了 (\"mucho más templado\").",
+      "targetId": "l11_g_bi"
+    },
+    {
+      "id": "l11_advanced_d1_zhes_1",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d1",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "Sin Pinyin, elige la traducción precisa de \"冷\":",
+      "audioText": "冷",
+      "options": [
+        "frío",
+        "clima / tiempo",
+        "en comparación con / que",
+        "llover"
+      ],
+      "answer": "frío",
+      "explanation": "冷 (lěng) significa \"frío\". Ej.: 冬天很冷。",
+      "targetId": "l11_v_leng"
+    },
+    {
+      "id": "l11_advanced_d1_zhes_2",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d1",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "Sin Pinyin, elige la traducción precisa de \"热\":",
+      "audioText": "热",
+      "options": [
+        "llover",
+        "caluroso / caliente",
+        "clima / tiempo",
+        "en comparación con / que"
+      ],
+      "answer": "caluroso / caliente",
+      "explanation": "热 (rè) significa \"caluroso / caliente\". Ej.: 昨天比今天热。",
+      "targetId": "l11_v_re"
+    },
+    {
+      "id": "l11_advanced_d1_zhes_3",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d1",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "Sin Pinyin, elige la traducción precisa de \"雨伞\":",
+      "audioText": "雨伞",
+      "options": [
+        "paraguas",
+        "clima / tiempo",
+        "en comparación con / que",
+        "llover"
+      ],
+      "answer": "paraguas",
+      "explanation": "雨伞 (yǔsǎn) significa \"paraguas\". Ej.: 别忘了带雨伞。",
+      "targetId": "l11_v_yusan"
+    },
+    {
+      "id": "l11_advanced_d1_eszh_1",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d1",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"clima / tiempo\"?",
+      "hint": "Recuerda tanto los caracteres como su uso.",
+      "audioText": "天气",
+      "options": [
+        "预报",
+        "天气",
+        "比",
+        "下雨"
+      ],
+      "answer": "天气",
+      "explanation": "\"clima / tiempo\" se dice 天气 (tiānqì).",
+      "targetId": "l11_v_tianqi"
+    },
+    {
+      "id": "l11_advanced_d1_eszh_2",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d1",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"en comparación con / que\"?",
+      "hint": "Recuerda tanto los caracteres como su uso.",
+      "audioText": "比",
+      "options": [
+        "比",
+        "天气",
+        "下雨",
+        "预报"
+      ],
+      "answer": "比",
+      "explanation": "\"en comparación con / que\" se dice 比 (bǐ).",
+      "targetId": "l11_v_bi"
+    },
+    {
+      "id": "l11_advanced_d1_eszh_3",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d1",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"llover\"?",
+      "hint": "Recuerda tanto los caracteres como su uso.",
+      "audioText": "下雨",
+      "options": [
+        "天气",
+        "比",
+        "预报",
+        "下雨"
+      ],
+      "answer": "下雨",
+      "explanation": "\"llover\" se dice 下雨 (xià yǔ).",
+      "targetId": "l11_v_xiayu"
+    },
+    {
+      "id": "l11_advanced_d1_ctx_1",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d1",
+      "direction": "context",
+      "type": "listen",
+      "prompt": "Escucha el audio en mandarín y selecciona su significado:",
+      "audioText": "预报",
+      "options": [
+        "pronóstico / pronosticar",
+        "clima / tiempo",
+        "en comparación con / que",
+        "llover"
+      ],
+      "answer": "pronóstico / pronosticar",
+      "explanation": "Escuchaste 预报 (yùbào): \"pronóstico / pronosticar\".",
+      "targetId": "l11_v_yubao"
+    },
+    {
+      "id": "l11_advanced_d1_ctx_2",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d1",
+      "direction": "context",
+      "type": "fill",
+      "prompt": "Completa la oración: 明天会____暖和。 (Mañana estará aún más templado.)",
+      "hint": "gèng",
+      "audioText": "明天会更暖和。",
+      "options": [
+        "天气",
+        "比",
+        "下雨",
+        "更"
+      ],
+      "answer": "更",
+      "explanation": "Oración completa: 明天会更暖和。 (Míngtiān huì gèng nuǎnhuo.).",
+      "targetId": "l11_v_geng"
+    },
+    {
+      "id": "l11_advanced_d1_ctx_3",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d1",
+      "direction": "context",
+      "type": "listen",
+      "prompt": "Escucha la frase y elige a qué palabra clave corresponde:",
+      "audioText": "春天非常暖和。",
+      "options": [
+        "比",
+        "下雨",
+        "暖和",
+        "天气"
+      ],
+      "answer": "暖和",
+      "explanation": "La frase dice: 春天非常暖和。 — \"La primavera es muy templada.\".",
+      "targetId": "l11_v_nuanhuo"
+    },
+    {
+      "id": "l11_advanced_d2_zhes_1",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d2",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "Sin Pinyin, elige la traducción precisa de \"阴天\":",
+      "audioText": "阴天",
+      "options": [
+        "terrible / ¡qué mal!",
+        "día nublado",
+        "nevar",
+        "hacer viento / soplar viento"
+      ],
+      "answer": "día nublado",
+      "explanation": "阴天 (yīntiān) significa \"día nublado\". Ej.: 昨天是阴天。",
+      "targetId": "l11_v_yintian"
+    },
+    {
+      "id": "l11_advanced_d2_zhes_2",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d2",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "Sin Pinyin, elige la traducción precisa de \"晴天\":",
+      "audioText": "晴天",
+      "options": [
+        "terrible / ¡qué mal!",
+        "día soleado / despejado",
+        "nevar",
+        "hacer viento / soplar viento"
+      ],
+      "answer": "día soleado / despejado",
+      "explanation": "晴天 (qíngtiān) significa \"día soleado / despejado\". Ej.: 我希望周末是晴天。",
+      "targetId": "l11_v_qingtian"
+    },
+    {
+      "id": "l11_advanced_d2_zhes_3",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d2",
+      "direction": "zh-es",
+      "type": "mcq",
+      "prompt": "Sin Pinyin, elige la traducción precisa de \"不但……而且……\":",
+      "audioText": "不但……而且……",
+      "options": [
+        "terrible / ¡qué mal!",
+        "no solo..., sino también...",
+        "nevar",
+        "hacer viento / soplar viento"
+      ],
+      "answer": "no solo..., sino también...",
+      "explanation": "不但……而且…… (búdàn... érqiě...) significa \"no solo..., sino también...\". Ej.: 这里不但冷，而且刮风。",
+      "targetId": "l11_v_buda"
+    },
+    {
+      "id": "l11_advanced_d2_eszh_1",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d2",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"nevar\"?",
+      "hint": "Recuerda tanto los caracteres como su uso.",
+      "audioText": "下雪",
+      "options": [
+        "非常",
+        "下雪",
+        "刮风",
+        "糟糕"
+      ],
+      "answer": "下雪",
+      "explanation": "\"nevar\" se dice 下雪 (xià xuě).",
+      "targetId": "l11_v_xiaxue"
+    },
+    {
+      "id": "l11_advanced_d2_eszh_2",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d2",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"hacer viento / soplar viento\"?",
+      "hint": "Recuerda tanto los caracteres como su uso.",
+      "audioText": "刮风",
+      "options": [
+        "刮风",
+        "下雪",
+        "糟糕",
+        "非常"
+      ],
+      "answer": "刮风",
+      "explanation": "\"hacer viento / soplar viento\" se dice 刮风 (guā fēng).",
+      "targetId": "l11_v_guafeng"
+    },
+    {
+      "id": "l11_advanced_d2_eszh_3",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d2",
+      "direction": "es-zh",
+      "type": "mcq",
+      "prompt": "¿Cómo se escribe en chino \"terrible / ¡qué mal!\"?",
+      "hint": "Recuerda tanto los caracteres como su uso.",
+      "audioText": "糟糕",
+      "options": [
+        "下雪",
+        "刮风",
+        "非常",
+        "糟糕"
+      ],
+      "answer": "糟糕",
+      "explanation": "\"terrible / ¡qué mal!\" se dice 糟糕 (zāogāo).",
+      "targetId": "l11_v_zaogao"
+    },
+    {
+      "id": "l11_advanced_d2_ctx_1",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d2",
+      "direction": "context",
+      "type": "listen",
+      "prompt": "Escucha el audio en mandarín y selecciona su significado:",
+      "audioText": "非常",
+      "options": [
+        "terrible / ¡qué mal!",
+        "sumamente / muy",
+        "nevar",
+        "hacer viento / soplar viento"
+      ],
+      "answer": "sumamente / muy",
+      "explanation": "Escuchaste 非常 (fēicháng): \"sumamente / muy\".",
+      "targetId": "l11_v_feichang"
+    },
+    {
+      "id": "l11_advanced_d2_ctx_2",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d2",
+      "direction": "context",
+      "type": "fill",
+      "prompt": "Completa la oración: ____雪下得很大。 (El año pasado nevó muchísimo.)",
+      "hint": "qùnián",
+      "audioText": "去年雪下得很大。",
+      "options": [
+        "刮风",
+        "糟糕",
+        "去年",
+        "下雪"
+      ],
+      "answer": "去年",
+      "explanation": "Oración completa: 去年雪下得很大。 (Qùnián xuě xià de hěn dà.).",
+      "targetId": "l11_v_qunian"
+    },
+    {
+      "id": "l11_advanced_d2_ctx_3",
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "d2",
+      "direction": "context",
+      "type": "listen",
+      "prompt": "Escucha la frase y elige a qué palabra clave corresponde:",
+      "audioText": "今天的温度很低。",
+      "options": [
+        "刮风",
+        "糟糕",
+        "温度",
+        "下雪"
+      ],
+      "answer": "温度",
+      "explanation": "La frase dice: 今天的温度很低。 — \"La temperatura de hoy es muy baja.\".",
+      "targetId": "l11_v_dianshi"
+    },
+    {
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "grammar",
+      "direction": "zh-es",
+      "type": "mcq",
+      "id": "l11_advanced_grammar_zhes_1",
+      "prompt": "Identifica cuál oración es gramaticalmente CORRECTA:",
+      "audioText": "今天比昨天更冷",
+      "options": [
+        "今天比昨天更冷。",
+        "今天比昨天很冷。",
+        "今天比昨天非常冷。",
+        "今天很比昨天冷。"
+      ],
+      "answer": "今天比昨天更冷。",
+      "explanation": "Con 比 se puede usar 更, pero nunca 很 ni 非常 delante del adjetivo.",
+      "targetId": "l11_g_geng"
+    },
+    {
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "grammar",
+      "direction": "zh-es",
+      "type": "mcq",
+      "id": "l11_advanced_grammar_zhes_2",
+      "prompt": "¿Por qué es natural decir \"又冷又湿\" en una queja sobre el clima?",
+      "audioText": "今天的天气又冷又阴",
+      "options": [
+        "Porque 又…又… acumula dos características negativas o positivas simultáneas.",
+        "Porque solo se usa con el pasado.",
+        "Porque reemplaza a la palabra 天气.",
+        "Porque forma una pregunta retórica."
+      ],
+      "answer": "Porque 又…又… acumula dos características negativas o positivas simultáneas.",
+      "explanation": "又 + A + 又 + B enfatiza que ambas condiciones se dan al mismo tiempo.",
+      "targetId": "l11_g_you_you"
+    },
+    {
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "grammar",
+      "direction": "zh-es",
+      "type": "mcq",
+      "id": "l11_advanced_grammar_zhes_3",
+      "prompt": "Analiza: \"天气预报说下午会下雨，出门带把伞吧。\" ¿Qué función cumple 会?",
+      "audioText": "天气预报说下午会下雨",
+      "options": [
+        "Indicar una predicción probable basada en el pronóstico",
+        "Comparar dos ciudades",
+        "Expresar una habilidad aprendida",
+        "Marcar el pasado reciente"
+      ],
+      "answer": "Indicar una predicción probable basada en el pronóstico",
+      "explanation": "Aquí 会 no significa \"saber hacer\", sino probabilidad futura.",
+      "targetId": "l11_g_hui"
+    },
+    {
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "grammar",
+      "direction": "es-zh",
+      "type": "mcq",
+      "id": "l11_advanced_grammar_eszh_1",
+      "prompt": "Elige la opción más natural: \"El clima aquí no solo es terrible, sino que también hace un viento fuerte.\"",
+      "audioText": "这里的天气不但很糟糕，而且刮大风",
+      "options": [
+        "这里的天气不但很糟糕，而且刮大风。",
+        "这里的天气比很糟糕，而且刮大风。",
+        "这里的天气很比糟糕，又刮大风。",
+        "这里的天气更糟糕，了刮大风。"
+      ],
+      "answer": "这里的天气不但很糟糕，而且刮大风。",
+      "explanation": "不但……而且…… permite escalar de un adjetivo a un hecho adicional.",
+      "targetId": "l11_g_budan"
+    },
+    {
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "grammar",
+      "direction": "es-zh",
+      "type": "mcq",
+      "id": "l11_advanced_grammar_eszh_2",
+      "prompt": "Traduce de forma idiomática: \"El invierno del año pasado estuvo aún más frío.\"",
+      "audioText": "去年冬天更冷",
+      "options": [
+        "去年冬天更冷。",
+        "去年冬天比冷。",
+        "去年冬天了很冷。",
+        "去年冬天又冷。"
+      ],
+      "answer": "去年冬天更冷。",
+      "explanation": "更 (gèng) basta para expresar \"aún más frío\" cuando el punto de referencia se sobreentiende.",
+      "targetId": "l11_g_geng"
+    },
+    {
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "grammar",
+      "direction": "es-zh",
+      "type": "mcq",
+      "id": "l11_advanced_grammar_eszh_3",
+      "prompt": "¿Qué frase indica que empezó a nevar hace un momento?",
+      "audioText": "外面下雪了",
+      "options": [
+        "外面下雪了！",
+        "外面会下雪吗？",
+        "外面比下雪。",
+        "外面又下雪。"
+      ],
+      "answer": "外面下雪了！",
+      "explanation": "了 final marca el inicio del nuevo fenómeno climático.",
+      "targetId": "l11_g_le_change"
+    },
+    {
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "grammar",
+      "direction": "context",
+      "type": "fill",
+      "id": "l11_advanced_grammar_ctx_1",
+      "prompt": "Elige el adverbio correcto para comparar sin error: 北京冬天比上海 ___ 冷。",
+      "audioText": "北京冬天比上海更冷",
+      "options": [
+        "更",
+        "很",
+        "非常",
+        "真"
+      ],
+      "answer": "更",
+      "explanation": "En comparaciones con 比 está prohibido usar 很, 非常 o 真; sí se admite 更.",
+      "targetId": "l11_g_geng"
+    },
+    {
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "grammar",
+      "direction": "context",
+      "type": "order",
+      "id": "l11_advanced_grammar_ctx_2",
+      "prompt": "Ordena: \"Mañana estará aún más soleado y agradable.\"",
+      "audioText": "明天会更暖和",
+      "tokens": [
+        "暖和",
+        "更",
+        "明天",
+        "会"
+      ],
+      "answer": "明天 会 更 暖和",
+      "explanation": "Orden natural: Tiempo (明天) + 会 + 更 + Adjetivo.",
+      "targetId": "l11_g_hui"
+    },
+    {
+      "lessonId": "l11",
+      "level": "advanced",
+      "part": "grammar",
+      "direction": "context",
+      "type": "listen",
+      "id": "l11_advanced_grammar_ctx_3",
+      "prompt": "Escucha la frase y selecciona el error que EVITA correctamente:",
+      "audioText": "今天比昨天冷多了",
+      "options": [
+        "Evita poner 很 antes de 冷",
+        "Evita poner sujeto",
+        "Evita el tiempo verbal",
+        "Usa dos veces 不但"
+      ],
+      "answer": "Evita poner 很 antes de 冷",
+      "explanation": "En 今天比昨天冷多了 el grado se expresa al final con 多了.",
+      "targetId": "l11_g_bi"
+    }
+  ],
+  "resources": []
+}

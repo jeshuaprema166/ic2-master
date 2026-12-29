@@ -1,0 +1,37 @@
+{
+  "id": "l12",
+  "number": 12,
+  "blockId": "A",
+  "titleEs": "De Comida / Restaurantes",
+  "titleEn": "Dining",
+  "titleZh": "吃饭",
+  "titlePinyin": "chīfàn",
+  "mission": "Pedir platos en restaurantes y comedores, describir sabores y preferencias.",
+  "status": "skeleton",
+  "dialogue1": {
+    "title": "Diálogo 1",
+    "subtitle": "Pendiente de cargar desde NotebookLM",
+    "kind": "dialogue",
+    "lines": []
+  },
+  "dialogue2": {
+    "title": "Diálogo 2",
+    "subtitle": "Pendiente de cargar desde NotebookLM",
+    "kind": "dialogue",
+    "lines": []
+  },
+  "vocab": [],
+  "grammar": [],
+  "culture": {
+    "title": "Cultural Literacy",
+    "summary": "Se completará al cargar la fuente de esta lección desde NotebookLM.",
+    "highlights": []
+  },
+  "extras": {
+    "wrapUp": [
+      "Pedir platos en restaurantes y comedores, describir sabores y preferencias."
+    ]
+  },
+  "exercises": [],
+  "resources": []
+}

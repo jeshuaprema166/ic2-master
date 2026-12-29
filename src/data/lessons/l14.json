@@ -1,0 +1,37 @@
+{
+  "id": "l14",
+  "number": 14,
+  "blockId": "B",
+  "titleEs": "Fiesta de Cumpleaños",
+  "titleEn": "Birthday Party",
+  "titleZh": "过生日",
+  "titlePinyin": "guò shēngrì",
+  "mission": "Aceptar o declinar invitaciones, describir personas y eventos sociales.",
+  "status": "skeleton",
+  "dialogue1": {
+    "title": "Diálogo 1",
+    "subtitle": "Pendiente de cargar desde NotebookLM",
+    "kind": "dialogue",
+    "lines": []
+  },
+  "dialogue2": {
+    "title": "Diálogo 2",
+    "subtitle": "Pendiente de cargar desde NotebookLM",
+    "kind": "dialogue",
+    "lines": []
+  },
+  "vocab": [],
+  "grammar": [],
+  "culture": {
+    "title": "Cultural Literacy",
+    "summary": "Se completará al cargar la fuente de esta lección desde NotebookLM.",
+    "highlights": []
+  },
+  "extras": {
+    "wrapUp": [
+      "Aceptar o declinar invitaciones, describir personas y eventos sociales."
+    ]
+  },
+  "exercises": [],
+  "resources": []
+}
